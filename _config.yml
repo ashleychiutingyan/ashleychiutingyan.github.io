@@ -13,15 +13,15 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: MM
-email:
-description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
-twitter_username: username
-github_username: username
-minimal_mistakes_skin: default
+
+title: Ashley Chiu Ting Yan"
+email: ashley10@connect.hku.hk
+description: "BBA (Accounting) and LLB student at HKU | R and data analytics"
+url                      : "https://ashleychiutingyan.github.io"   
+baseurl                  : ""                        
+repository               : "ashleychiutingyan/ashleychiutingyan.github.io"   
+github_username: ashleychiutingyan
+minimal_mistakes_skin: "mint"
 search: true
 
 # Build settings
@@ -57,29 +57,29 @@ plugins:
   - jemoji
   - jekyll-include-cache
 
+
+#sidebar profile
 author:
-  name   : "First Lastname"
-  avatar : "/assets/images/bio-photo.jpg"
-  bio    : "My awesome biography constrained to a sentence or two goes here."
+  name: "Ashley Chiu Ting Yan"                 
+  avatar: "/assets/images/bio-photo.jpg"             
+  bio: "BBA (Accounting) and LLB student at the University of Hong Kong. I use R to research on governance and compliance."   #here
+  location: "Hong Kong"
   links:
-    - label: "Website"
-      icon: "fas fa-fw fa-link"
-      url: "https://"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/"
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "mailto:ashley10@connect.hku.hk"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/"
+      url: "https://github.com/ashleychiutingyan"
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
       url: "https://instagram.com/"
 
 footer:
   links:
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/"
