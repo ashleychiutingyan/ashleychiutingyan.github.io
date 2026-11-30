@@ -14,7 +14,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Ashley Chiu Ting Yan"
+title: Ashley Chiu Ting Yan
 email: ashley10@connect.hku.hk
 description: "BBA (Accounting) and LLB student at HKU | R and data analytics"
 url                      : "https://ashleychiutingyan.github.io"   
