@@ -5,6 +5,6 @@ title: "About"
 
 ## About Me
 
-Hi, I'm Ashley. I'm a student at the University of Hong Kong, studying for a Bachelor of Business Administration (Accounting) and a Bachelor of Laws. 
+I don't wait for opportunities, I create them. Junior at the University of Hong Kong, studying for a Bachelor of Business Administration (Accounting) and a Bachelor of Laws. 
 
 
